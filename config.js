@@ -5,8 +5,8 @@
  * Supabase Dashboard -> Project Settings -> API
  */
 window.LCC_SUPABASE_CONFIG = {
-  SUPABASE_URL: "https://GANTI-PROJECT-ID-ANDA.supabase.co",
-  SUPABASE_ANON_KEY: "GANTI-DENGAN-ANON-PUBLIC-KEY-ANDA",
+  SUPABASE_URL: "https://hgrccmccgebndoiixpcx.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_DFhmcs5JnFKKtiaSd2CoyA_yQmXPWIS",
   APP_NAME: "LCC DIGITAL – SMART QUIZ BATTLE",
   APP_VERSION: "1.0"
 };
